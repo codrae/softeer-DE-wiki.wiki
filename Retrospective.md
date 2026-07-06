@@ -43,3 +43,28 @@ INTO CustomersBSP
 FROM Customers
 WHERE CustomerName LIKE '[bsp]%';
 ```
+
+---
+
+# 2026.07.06(월)
+## Self - Review
+### 1주차 리뷰
+- 실질적으로 바뀔 수 있는 action에 대해 회고를 작성하자.
+- 실무적 관점, Context와 함께 상황에 맞는 Solution을 찾아나가자.
+- EDA에 대한 새로운 시각 : 데이터를 짧게 살펴보며, 필요한/쓸모없는 데이터를 수집/폐기하는 과정
+- 항상 Silent Failure을 경계하자. (Data는 내가 원하는대로 돌아가지 않아!)
+### 2주차 직무 교육
+- Task Parallelism vs Data Parallelism
+- Prototyping : "누구"의 "어떤" 문제를 해결할 수 있는지 검증 
+### Weekly Mission
+- Python의 참조 카운팅을 통한 메모리 관리 -> GIL -> Multiprocessing Package 등장
+- 주요 클래스 : Process, Pool / Queue, Pipe / Value, Manager / Lock, Semaphore
+
+## KPT 회고
+### Keep
+- 과제를 수행하기에 앞서 해당 내용에 대해 사전 조사 및 공식 라이브러리를 읽음.
+### Problem
+- 일정관리 측면에서 Time Boxing을 잘하자. (라이브러리를 읽다가 본 과제를 못하면 안되니..)
+   => 과제에 대한 사전 이해 시간 Max를 1시간으로. (금일 약 3시간 소요)
+### Try
+- 이론보다, Mistake에서 많은 것을 얻어가자.
