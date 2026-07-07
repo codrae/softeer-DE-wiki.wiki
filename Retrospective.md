@@ -69,7 +69,7 @@ WHERE CustomerName LIKE '[bsp]%';
 ### Try
 - 이론보다, Mistake에서 많은 것을 얻어가자.
 
-# 2026.07.06(월)
+# 2026.07.07(화)
 ## Self - Review
 ### W2 M1 ~ M4 : Multiprocessing
 - data class 사용에 대해 고민해보자. (확장성 고려)
