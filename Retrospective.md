@@ -68,3 +68,22 @@ WHERE CustomerName LIKE '[bsp]%';
    => 과제에 대한 사전 이해 시간 Max를 1시간으로. (금일 약 3시간 소요)
 ### Try
 - 이론보다, Mistake에서 많은 것을 얻어가자.
+
+# 2026.07.06(월)
+## Self - Review
+### W2 M1 ~ M4 : Multiprocessing
+- data class 사용에 대해 고민해보자. (확장성 고려)
+- 공유자원 Queue에 대해서 동시에 task를 넣고 뺄려면 어떻게 해야 할까?
+- start()후 join()전에 queue에서 task를 get 해야하는 이유.
+
+### W2 M5 : Sementic Analysis
+- Text 데이터의 특성 및 전처리 방식 
+- 감성 분석 3가지 기법
+- Beautiful Soup vs Selenium vs Scrapy
+## KPT 회고
+### Keep
+- ETL 과정을 한번에 코딩하는 것이 아니라, 각각의 단계별로 구현하며 검증을 반복했다.
+### Problem
+- 주제를 구체화하는 것이 아닌, 주제를 선정하는데 필요 이상의 시간을 소모했다. 후보군 -> 필터링 -> 평가 -> 최종 선택. (중요하고 긴급한 일이 무엇인지 잘 판단해서 우선순위에 맞게 수행하자.)
+### Try
+- 공유 colab에 작성하기보다, pr을 통해 협업하고 결과물을 jupyter notebook으로 변환하는게 좋았을까?
