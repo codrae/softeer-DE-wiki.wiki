@@ -87,3 +87,23 @@ WHERE CustomerName LIKE '[bsp]%';
 - 주제를 구체화하는 것이 아닌, 주제를 선정하는데 필요 이상의 시간을 소모했다. 후보군 -> 필터링 -> 평가 -> 최종 선택. (중요하고 긴급한 일이 무엇인지 잘 판단해서 우선순위에 맞게 수행하자.)
 ### Try
 - 공유 colab에 작성하기보다, pr을 통해 협업하고 결과물을 jupyter notebook으로 변환하는게 좋았을까?
+# 2026.07.08(수)
+## Self - Review
+### W2 M5
+- scrapy version간 함수 차이점 async start vs start_request
+- .py환경과 달리 .iypnb에서 같는 환경의 차이점 -> nest_asyncio.apply()를 통한 루프 충돌 방지
+- 로그에 대한 노출 설정 -> INFO
+
+### W2 M6
+- user data 활용 EC2 생성
+- ECR (Elastic Container Registry) 활용해서 EC2에 이미지 배포하기
+- MFA 통해 AWS CLI 연결하기(Access Key) : AWS Configure, Credential, STS 임시 자격 증명, SCP(Service Control Policy)
+- 로컬/Docker/EC2 환경 확인 (AMD vs ARM)
+## KPT 회고
+### Keep
+- Claude에게 질의하며 에러를 해결하고 나서, 나만의 언어로 다시 정리하며 나의 것으로 만들기.
+### Problem
+- jupyter notebook 2개중 한개만 확인하고, 이미지 빌드 ->(실행 안됨) -> 로컬 실행 확인후 EC2 배포 ->(아키텍쳐 충돌)
+- 위와 같은 문제를 마주하지 않기 위해, 중간중간 단계별로 검증을 꼼꼼히 하자. 전체 그림을 그리고 각 포인트간 확인해야할 부분들을 적어보자.
+### Try
+- 도커 이미지 최적화 후, ECR에서 새로운 버전의 이미지를 풀 받아서 재배포하기.
