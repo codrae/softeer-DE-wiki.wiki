@@ -89,6 +89,13 @@ WHERE CustomerName LIKE '[bsp]%';
 - 공유 colab에 작성하기보다, pr을 통해 협업하고 결과물을 jupyter notebook으로 변환하는게 좋았을까?
 # 2026.07.08(수)
 ## Self - Review
+### Data Architecture
+- 자연키 vs 대리키. 우리는 언제 대리키를 사용해야 할까? UUID를 사용하는 이유는?
+- 언제 보조 식별자를 사용하는가? 복합 pk 사용시와의 차이점은?
+- 비정규화와 반정규화의 차이점은?
+- 키가 아닌 속성이 키를 결정하는 이행 종속이 있다면?
+- 서브타입 : 테이블 구성 3가지 전략 (Roll-Up, Roll-Down, Hacksaw)
+- CREATE DATABASE 실행시 물리적으로 무슨 일이 발생할까?
 ### W2 M5
 - scrapy version간 함수 차이점 async start vs start_request
 - .py환경과 달리 .iypnb에서 같는 환경의 차이점 -> nest_asyncio.apply()를 통한 루프 충돌 방지
