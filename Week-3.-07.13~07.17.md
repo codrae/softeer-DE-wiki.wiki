@@ -1,0 +1,27 @@
+## 7/06 (월)
+
+## Self-Review
+### 2주차 직무 교육 - Introduction to Apache Hadoop
+- 기술을 사용할때, 왜 태어났는지, 어떤 문제를 해결하기 위해 등장했는지 알아보자!
+- 2000년경 구글/페이스북.. 으로 인해 웹 데이터가 폭발적으로 증가하며 이를 저장하고, 처리하기 위해서.
+- Simple Coherency Model : 로그와 같은 데이터가 타깃이었기에, Write once Read many 구조가 선택 가능했다.
+- Moving Computation is Cheaper than Moving Data. 데이터를 나누고, 그곳에 작은 코드를 보내 수행.
+- Container는 N개 가능하며, AM은 1Job당 1개 배치된다.(Application Manager/Master 구분하자.)
+- Resource Manager와 NameNode 모두 "Master Node" 역할이다. (다른 물리서버에 있을수도 있음)
+
+### W3M1. Hadoop Single-Node Cluster on Docker
+- entrypoint.sh 작성 : ssh시작 -> namenode 최초포맷 -> HDFS 데몬 시작 -> YARN 데몬 시작 -> 컨테이너 종료 막는 foreground process유지.
+- Volume Mount : Named Volume vs Bind Mount
+- Docker Multi-arch로 인해서 기본 OS Image ARM으로 설치되는 현상.. <->  AMD와 trade-off 존재.
+
+### KPT 회고
+**Keep**
+- 기술의 사용 목적, 배경을 정확히 인지하자.
+
+**Problem**
+- Docker 내부 구조에 대한 이해가 부족하다. 관련 도서 다시 읽자!
+
+**Try**
+- 
+
+---
