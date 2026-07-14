@@ -25,3 +25,19 @@
 - 
 
 ---
+## 7/07 (화)
+## Self-Review
+### W3M2. Hadoop Multi-Node Cluster on Docker
+- Dockerfile.base를 사용하여 master/worker node를 분리
+- 하나의 Job에 대해 2개의 Task가 발생. Map/Reduce. Map은 데이터 지역성을 고려하여 배정. Reduce는 리소스를 고려하여 배정.
+- 하둡 생태계 주요 설정 파일 : core-site.xml, hdfs-site.xml, mapred-site.xml, yarn-site.xml
+
+### KPT 회고
+**Keep**
+- 정석적인 방법으로 요구사항에 매몰되지 않고 공부하자.
+
+**Problem**
+- 과제 1,2 하나씩 풀이해가는것보다 1~6까지의 전체 흐름을 먼저 살펴보고 임하자.
+
+**Try**
+- 
