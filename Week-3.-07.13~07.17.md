@@ -1,7 +1,7 @@
-## 7/06 (월)
+## 7/13 (월)
 
 ## Self-Review
-### 2주차 직무 교육 - Introduction to Apache Hadoop
+### 3주차 직무 교육 - Introduction to Apache Hadoop
 - 기술을 사용할때, 왜 태어났는지, 어떤 문제를 해결하기 위해 등장했는지 알아보자!
 - 2000년경 구글/페이스북.. 으로 인해 웹 데이터가 폭발적으로 증가하며 이를 저장하고, 처리하기 위해서.
 - Simple Coherency Model : 로그와 같은 데이터가 타깃이었기에, Write once Read many 구조가 선택 가능했다.
@@ -25,7 +25,7 @@
 - 
 
 ---
-## 7/07 (화)
+## 7/14 (화)
 ## Self-Review
 ### W3M2. Hadoop Multi-Node Cluster on Docker
 - Dockerfile.base를 사용하여 master/worker node를 분리
@@ -43,7 +43,7 @@
 - 
 
 ---
-## 7/08 (수)
+## 7/15 (수)
 ## Self-Review
 ### Data Architect 
 - 데이터 표준화가 없을 때의 문제점 : 중복 데이터, 불일치 발생, 학습 비용 폭발
@@ -56,6 +56,22 @@
 
 **Problem**
 - 집중이 안된다면, 장소를 옮겨서 해보는것도 방법.
+
+**Try**
+- 
+---
+## 7/16 (목)
+## Self-Review
+### 3주차 직무교육 리뷰
+- 코드를 작성하는 습관은 쉽게 바뀌지 않는다. 항상 보안에 신경쓰자. ENV HDFS_NAMENODE_USER = root -> 위험!!
+- configuration 수정 요청이 들어왔을때, 확인할것은?   mapreduce.jobhistory.address = namenode:1200 => 해당 포트를 사용하고 있는게 없는지, jobhistory를 켰는지/돌아가고 있는지
+
+### KPT 회고
+**Keep**
+- 일정관리를 기반으로 iteration을 돌며 완성해갔다!
+
+**Problem**
+- 계속 문서화하는것은 좋지만, 과정속에서 중요도가 낮은 내용은 지워가며 정리해나가자!
 
 **Try**
 - 
