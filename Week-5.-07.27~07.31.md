@@ -1,7 +1,7 @@
 ## 7/27 (월)
 
 ## Self-Review
-### 4주차 직무 교육 - Spark RDD
+### 5주차 직무 교육 - Spark RDD
 - 기존 Map/Shuffle/Reduce 단계간 I/O 병목이나, 데이터 재활용, 반복작업에 대한 mapreduce의 한계를 해결해줌.
 - RDD : Resilient Distributed Datasets. 불변성을 가지며, 병렬로 처리할 수 있는 파티셔닝된 레코드의 모음
 - job(action)당 dag1개, dag당 여러 stage가 존재. stage수가 적어지도록 최적화하자.
