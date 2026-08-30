@@ -1,6 +1,6 @@
 ## 8/3 (월)
 ## Self-Review
-### 4주차 직무 교육 - Optimizing Spark Jobs
+### 6주차 직무 교육 - Optimizing Spark Jobs
 -  Salting : 절대값 가지고 짜르기 위해서는 작은것의 대략적 size를 알아야 가능.
 - Checkpoint : 해당 RDD를 다른 곳에서 많이 사용하거나 할때, data lineage를 의도적으로 끊을 수 있음.
 ### KPT 회고
